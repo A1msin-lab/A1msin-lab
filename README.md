@@ -3,15 +3,14 @@
 
 
 ## 🌱 จุดมุ่งหมายและการเรียนรู้ปัจจุบัน
--ฝึกฝน Git และ Github ในระบบทีม
--เรียนรู้พัณนาโปรเจกต์ AI + n8n + Line OA + Supabase
--ฝึกการใช้ AI ให้มีประสิทธิภาพ
--อยากรู้ระบบการทำงานภายในองค์กร
-
+-ฝึกฝน Git และ Github ในระบบทีม<br>
+-เรียนรู้พัณนาโปรเจกต์ AI + n8n + Line OA + Supabase<br>
+-ฝึกการใช้ AI ให้มีประสิทธิภาพ<br>
+-อยากรู้ระบบการทำงานภายในองค์กร<br>
 
 ## 🛠️ ทักษะและความเชี่ยวชาญ (Technical Skills)
-**Languages:** Javascript , HTML/CSS, SQL, PHP 
-**Tools & Platforms:** Git, Github, VS Code, n8n, Supabase, Line OA, Railway
+**Languages:** Javascript , HTML/CSS, SQL, PHP<br>
+**Tools & Platforms:** Git, Github, VS Code, n8n, Supabase, Line OA, Railway<br>
 **Database:** PostgreSQL, MySQL
 
 
@@ -20,8 +19,8 @@
 
 
 ## 📭 ช่องทางการติดต่อ (Contact Information)
-**Email:** narawitkantasa@gmail.com
-**Linkin:** https://www.linkedin.com/in/narawit-kantasa-06aa4a429/
-**Portfolio Website:** [URL]
+**Email:** narawitkantasa@gmail.com<br>
+**Linkin:** https://www.linkedin.com/in/narawit-kantasa-06aa4a429/<br>
+**Portfolio Website:** [URL]<br>
 
 
