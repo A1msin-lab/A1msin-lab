@@ -19,6 +19,7 @@
 
 
 ## 📭 ช่องทางการติดต่อ (Contact Information)
+**Phone:** 091-7137-762
 **Email:** narawitkantasa@gmail.com<br>
 **Linkin:** https://www.linkedin.com/in/narawit-kantasa-06aa4a429/<br>
 **Portfolio Website:** [https://my-portfolio-ochre-delta-42.vercel.app]<br>
